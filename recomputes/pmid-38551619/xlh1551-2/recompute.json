@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38551619"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "App users, app decliners and control participants sum to enrollment",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      77,
+      61,
+      159
+    ]
+  },
+  "inputs_from": "Abstract Results, group sizes and enrollment count",
+  "reported": "297",
+  "locator": "Abstract, Results",
+  "quotes": {
+    "reported": "Out of 493 invited patients, 297 (60.2%) were enrolled in this study.",
+    "parts": [
+      "Group 1 included 77 patients (median age 69 years). Group 2 included 61 patients, and their median age was higher (median age 79 years). Group 3 included 159 patients (median age 74 years).",
+      "Group 1 included 77 patients (median age 69 years). Group 2 included 61 patients, and their median age was higher (median age 79 years). Group 3 included 159 patients (median age 74 years).",
+      "Group 1 included 77 patients (median age 69 years). Group 2 included 61 patients, and their median age was higher (median age 79 years). Group 3 included 159 patients (median age 74 years)."
+    ]
+  },
+  "note": "The reported totals for app users (77), app decliners (61) and controls (159) sum to the 297 enrolled patients. App use versus refusal describes uptake.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11015376",
+    "sha256": "44cffd77a18e1982e657be6892b45431912e1800229331eb3abb89b380f0ec9a",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
