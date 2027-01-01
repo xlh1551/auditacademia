@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40709110"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Table 3 NSAID use, intervention",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 39,
+    "denominator": 41
+  },
+  "inputs_from": "Table 3 reported therapeutic action count and arm denominator",
+  "reported": "95.1",
+  "locator": "Table 3, NSAID use, intervention",
+  "quotes": {
+    "reported": "NSAID use, frequency (%) | 39 (95.1%) | 41 (100%) | 0.247",
+    "numerator": "NSAID use, frequency (%) | 39 (95.1%) | 41 (100%) | 0.247",
+    "denominator": "Intervention Group (n=41) | Control Group (n=41) | p-value"
+  },
+  "note": "39/41 = 95.12195122%, compatible with the printed 95.1%. These are patient-reported therapeutic actions during the four-week follow-up, not randomized treatment-arm outcomes.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12288864",
+    "sha256": "71636b51290e9d49d2f9e22a029fa431ed0084b5d83199a7a0af7b7cbaf669ae",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
