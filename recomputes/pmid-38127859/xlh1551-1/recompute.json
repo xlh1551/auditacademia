@@ -1,0 +1,41 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38127859"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Overall postoperative CME",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 13,
+    "denominator": 132
+  },
+  "inputs_from": "Results, 13 patients with CME and 132 total patients; overall eye count stated separately",
+  "reported": "6.1",
+  "locator": "Results, overall CME",
+  "quotes": {
+    "reported": "Postoperative CME was noted on the SD-OCT of 13 patients, at a rate of 6.1% for all patients enrolled in the study.",
+    "numerator": "Postoperative CME was noted on the SD-OCT of 13 patients, at a rate of 6.1% for all patients enrolled in the study.",
+    "denominator": "Overall, 214 eyes (132 patients) met the inclusionary/exclusionary criteria and were analyzed."
+  },
+  "note": "Taken literally as a patient rate, 13/132 ×100 = 9.8485%, not the printed 6.1%. The printed 6.1% numerically matches 13/214 = 6.0748% using eyes, but the sentence calls the numerator 13 patients; the source does not establish whether this means patients, affected eyes, or another denominator. No affected-eye count is inferred.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11045462",
+    "sha256": "617c2d1556d9cec60fc253001f05de42a306c0e0bca5d009e5a88039a2d52bf1",
+    "same_place": "paragraph",
+    "alternatives": [
+      {
+        "replace": "denominator",
+        "with": 214
+      }
+    ],
+    "on": "2027-01-01"
+  }
+}
