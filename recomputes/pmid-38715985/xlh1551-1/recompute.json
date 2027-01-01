@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38715985"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Randomized arm sizes sum to total patients",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      25,
+      25
+    ]
+  },
+  "inputs_from": "Abstract, Methods, two assigned groups",
+  "reported": "50",
+  "locator": "Abstract, Methods, enrolled patient total",
+  "quotes": {
+    "reported": "Fifty patients who underwent cataract surgery at a single institution were involved. Twenty-five patients were instructed to wipe their eyelids twice a day from one to four weeks postoperatively, whereas the other 25 patients did not perform any eyelid hygiene.",
+    "parts": [
+      "Fifty patients who underwent cataract surgery at a single institution were involved. Twenty-five patients were instructed to wipe their eyelids twice a day from one to four weeks postoperatively, whereas the other 25 patients did not perform any eyelid hygiene.",
+      "Fifty patients who underwent cataract surgery at a single institution were involved. Twenty-five patients were instructed to wipe their eyelids twice a day from one to four weeks postoperatively, whereas the other 25 patients did not perform any eyelid hygiene."
+    ]
+  },
+  "note": "The 25 participants assigned to each of the two groups sum to the reported 50 patients.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11073929",
+    "sha256": "f1afc08ff4f3957298bd8809a5519b294deeb3f6d924d1df4086e35cff9741f2",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
