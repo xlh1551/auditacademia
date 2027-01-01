@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39052289"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Deaths in usual-care group",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 86,
+    "denominator": 1261
+  },
+  "inputs_from": "Safety assessments, deaths by group",
+  "reported": "7",
+  "locator": "Safety Assessments (Death, Serious ADWE, and Unintentional Overdose)",
+  "quotes": {
+    "reported": "We observed 86 deaths (7%) among the 1261 patients in the usual care group",
+    "numerator": "We observed 86 deaths (7%) among the 1261 patients in the usual care group",
+    "denominator": "We observed 86 deaths (7%) among the 1261 patients in the usual care group"
+  },
+  "note": "86 / 1261 = 6.82...%, which rounds to the printed 7% at whole-percent precision.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11273227",
+    "sha256": "0f0249852c3c317643c25eb53473ddb8d6c4484fc1ba9cf2c284eaa9af844329",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
