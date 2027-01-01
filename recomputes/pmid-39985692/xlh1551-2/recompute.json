@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39985692"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Participants who fell during 12 months across groups A, B and C",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      1,
+      2,
+      1
+    ]
+  },
+  "inputs_from": "Results, group-specific participant counts with falls",
+  "reported": "4",
+  "locator": "Results, incident falls during follow-up",
+  "quotes": {
+    "reported": "Out of the 4 who had a fall",
+    "parts": [
+      "1 was in group C",
+      "2 were in group B",
+      "1 was in group A"
+    ]
+  },
+  "note": "One participant in group A, two in B and one in C reported a fall. These sum to the four people described in the Results.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11846746",
+    "sha256": "519124ff57b8d5df136411f3f1db11b9eab194c4123f8ae9930b69d4de049be9",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
