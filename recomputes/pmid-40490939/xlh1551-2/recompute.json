@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40490939"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "FVR spectacle-free near tasks",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 99,
+    "denominator": 108
+  },
+  "inputs_from": "Abstract, patient-reported near vision",
+  "reported": "91.7",
+  "locator": "Abstract, patient-reported near vision",
+  "quotes": {
+    "reported": "Postoperatively, 92.7% (102/110) of the FVR patients were satisfied with their near vision, and 91.7% (99/108) of them did not require spectacles to do near-vision tasks, even for a prolonged duration.",
+    "numerator": "Postoperatively, 92.7% (102/110) of the FVR patients were satisfied with their near vision, and 91.7% (99/108) of them did not require spectacles to do near-vision tasks, even for a prolonged duration.",
+    "denominator": "Postoperatively, 92.7% (102/110) of the FVR patients were satisfied with their near vision, and 91.7% (99/108) of them did not require spectacles to do near-vision tasks, even for a prolonged duration."
+  },
+  "note": "99/108 × 100 = 91.6667%, which rounds to 91.7% at the published precision. The denominator counts participants. Table 3 prints 91.8% for the same 99/108, whereas direct rounding agrees with the abstract at 91.7%.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12447810",
+    "sha256": "aa9463d4a3eab92ed4ce15feab56ace970fa319d001fa2fe6cee1e4eb20f89b9",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
