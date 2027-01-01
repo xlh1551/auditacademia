@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42615706"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Three randomized groups sum to 87 participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      29,
+      29,
+      29
+    ]
+  },
+  "inputs_from": "Abstract and methods, allocation of 29 participants to each arm",
+  "reported": "87",
+  "locator": "Abstract, randomized group allocation; methods, final sample size",
+  "quotes": {
+    "parts": [
+      "29 per group",
+      "29 each group",
+      "29 each group"
+    ],
+    "reported": "eighty-seven women (18-60 years) with concurrent SUI and DD disorders randomly allocated into three groups"
+  },
+  "note": "The three reported 29-person groups sum to 87, matching the stated trial total. The primary symptom results are repeated-measures model findings; the paper does not print outcome numerators and denominators for direct rate recomputation.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13502717",
+    "sha256": "702bbdda845aeda8993f4d6d5159b69de1173db7914ead159ed4f7a84b7f505c",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
