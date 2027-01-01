@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "43034667"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Disorientation mean-reduction difference, vestibular rehabilitation minus control",
+  "kind": "difference",
+  "inputs": {
+    "a": 14.3,
+    "b": 5.3
+  },
+  "inputs_from": "Results, SSQ Disorientation mean reductions by randomized group",
+  "reported": "9.0",
+  "locator": "Results, Disorientation subscale",
+  "quotes": {
+    "reported": "Between-group difference in mean reduction: 9.0 points",
+    "a": "representing a mean reduction of 14.3 ± 5.0 points",
+    "b": "representing a mean reduction of 5.3 ± 4.1 points"
+  },
+  "note": "14.3−5.3=9.0 SSQ Disorientation points, matching the printed between-group difference in mean reduction. This is one of the study's prespecified co-primary outcomes.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13769106",
+    "sha256": "43ebd4f9e81ae12cf933ee423f58bdbe95f32d54a93c3118a4c86c25a2f98df7",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
