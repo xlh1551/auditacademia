@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41302650"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Peflex participants after three dropouts",
+  "kind": "difference",
+  "inputs": {
+    "a": 20,
+    "b": 3
+  },
+  "inputs_from": "Results, initial Peflex randomized count and dropouts before completion",
+  "reported": "17",
+  "locator": "Results, participant flow paragraph",
+  "quotes": {
+    "a": "20 in the Peflex group",
+    "b": "Three (8.5%) participants from the Peflex group dropped out",
+    "reported": "17 participants in the Peflex group"
+  },
+  "note": "20 randomized to Peflex minus 3 dropouts gives 17, matching the reported Peflex completers before adherence exclusions.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12652925",
+    "sha256": "c8ae873101e1c1b5c03ba41612d9e4254a86b4a54f53cd9983b6f23c9702dabe",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
