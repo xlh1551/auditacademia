@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41401375"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Mobile-app exercise adherence at least five days weekly",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 11,
+    "denominator": 16
+  },
+  "inputs_from": "Results, intervention-group survey",
+  "reported": "69",
+  "locator": "Results, exercise adherence",
+  "quotes": {
+    "reported": "During the intervention period, adherence to the mobile app-based exercise program was high: 69% (n=11) of participants reported exercising ≥5 days per week, and 38% (n=6) reported daily exercise.",
+    "numerator": "During the intervention period, adherence to the mobile app-based exercise program was high: 69% (n=11) of participants reported exercising ≥5 days per week, and 38% (n=6) reported daily exercise.",
+    "denominator": "All 16 participants in the intervention group completed the mobile app-related survey."
+  },
+  "note": "11/16 = 68.75%, which rounds to 69% at the printed whole-percent precision.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12707693",
+    "sha256": "392176147ff7fff3fdf9f5c3fdc8314343ac3eb9250a29274fbb9fa180cf8581",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
