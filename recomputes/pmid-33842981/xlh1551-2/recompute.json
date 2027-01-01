@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "33842981"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Moderate/severe Glasgow Coma Scale classification",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 3,
+    "denominator": 64
+  },
+  "inputs_from": "Table I/II row count and table title with total N=64",
+  "reported": "4.7",
+  "locator": "Table II, GCS classification row",
+  "quotes": {
+    "numerator": "Moderate (GCS 12-9)/Severe (GCS 3-8) | 3 (4.7)",
+    "denominator": "Injury-related characteristics of the 64 participants",
+    "reported": "Moderate (GCS 12-9)/Severe (GCS 3-8) | 3 (4.7)"
+  },
+  "note": "3/64 = 4.6875%, which rounds directly to 4.7% at the displayed precision.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC8814830",
+    "sha256": "270b687c10fbedef94c4f2787aed6e1010e8157c31fe9da92c475b50b77fc928",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
