@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41186701"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Week 16 complete-assessment groups total 51 participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      27,
+      24
+    ]
+  },
+  "inputs_from": "Table 3, week 16/end-of-treatment groups",
+  "reported": "51",
+  "locator": "Table 3, week 16/end-of-treatment groups",
+  "quotes": {
+    "parts": [
+      "Control group (n = 27)",
+      "Intervention (n = 24)"
+    ],
+    "reported": "Group (n = 51)"
+  },
+  "note": "The displayed group Ns sum to 51, matching the stated total 51. This is an assessment-population count check, not an efficacy result.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13086651",
+    "sha256": "4aecedaf73e725c3e92035ed15533a9f2735dabe84a3b15f2bc3a5e211588ee6",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
