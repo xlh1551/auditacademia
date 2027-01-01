@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41053896"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Hearing efficacy at 10 days cured, control group",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 4,
+    "denominator": 51
+  },
+  "inputs_from": "Table 4, hearing efficacy at 10 days, printed category numerator and group denominator",
+  "reported": "7.8",
+  "locator": "Table 4, hearing efficacy at 10 days",
+  "quotes": {
+    "reported": "Hearing Efficacy | Control (n = 51) | 4 (7.8%) | 5 (9.8%) | 18 (35.3%) | 24 (47.1%) | 52.9 (39.1 to 66.7) | < 0.001",
+    "numerator": "Hearing Efficacy | Control (n = 51) | 4 (7.8%) | 5 (9.8%) | 18 (35.3%) | 24 (47.1%) | 52.9 (39.1 to 66.7) | < 0.001",
+    "denominator": "Hearing Efficacy | Control (n = 51) | 4 (7.8%) | 5 (9.8%) | 18 (35.3%) | 24 (47.1%) | 52.9 (39.1 to 66.7) | < 0.001"
+  },
+  "note": "4/51 = 7.84313725%, which rounds to the printed 7.8%. Denominator is the outcome-specific group n shown in this table row.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12502239",
+    "sha256": "f77db95a262836805e4a499721b3ad417d963f9a3e148a4e0972b49c8125ca6b",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
