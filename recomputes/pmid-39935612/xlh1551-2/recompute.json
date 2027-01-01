@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39935612"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Table 2 total header conflicts with its displayed arm Ns",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      27,
+      28
+    ]
+  },
+  "inputs_from": "Table 2 header, total and arm Ns",
+  "reported": "53",
+  "locator": "Table 2, baseline questionnaire sample-size header",
+  "quotes": {
+    "reported": "Total (n = 53) | VR group (n = 27) | Control group (n = 28) | p-value",
+    "parts": [
+      "Total (n = 53) | VR group (n = 27) | Control group (n = 28) | p-value",
+      "Total (n = 53) | VR group (n = 27) | Control group (n = 28) | p-value"
+    ]
+  },
+  "note": "The Table 2 header prints total n=53 while its arm Ns are 27 and 28, which sum to 55. The Results paragraph and Table 1 also give 55. The source contains a denominator inconsistency; no explanation is inferred. The abstract reports seven losses and arm counts of 26 and 27. The body reports three and two losses, leaving 27 and 28. The publication does not resolve which counts were used in Table 2.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11810741",
+    "sha256": "f432b63b954ab4020798f38e0d5666234d92910fc0f252fb77a83ab5acc22f5b",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
