@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40662090"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Sex counts sum to stated patient total",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      27,
+      23
+    ]
+  },
+  "inputs_from": "Results, participant flow",
+  "reported": "50",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "In total, 100 eyes of 50 patients were included. 27 women and 23 men were included, with a mean age of 70.5±7.2 years at the time of surgery.",
+    "parts": [
+      "In total, 100 eyes of 50 patients were included. 27 women and 23 men were included, with a mean age of 70.5±7.2 years at the time of surgery.",
+      "In total, 100 eyes of 50 patients were included. 27 women and 23 men were included, with a mean age of 70.5±7.2 years at the time of surgery."
+    ]
+  },
+  "note": "27 women + 23 men = 50 patients, matching the stated patient total. The study used paired bilateral eyes: 100 eyes from 50 patients.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12258334",
+    "sha256": "d3f6db0db9138593ea8a96819dd3dc3a6dbaafc1a81a563126c9042043a48569",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
