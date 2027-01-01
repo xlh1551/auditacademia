@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "31826336"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Mild ARDS among day-7 ARDS cases, vitamin D",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 6,
+    "denominator": 20
+  },
+  "inputs_from": "Table 2, End Points in the Primary Analysis Population",
+  "reported": "30.0",
+  "locator": "Table 2, End Points in the Primary Analysis Population",
+  "quotes": {
+    "reported": "Mild | 6 (30.0) | 20 | 4 (23.5) | 17 | 6.5 (-22.0 to 34.9)",
+    "numerator": "Mild | 6 (30.0) | 20 | 4 (23.5) | 17 | 6.5 (-22.0 to 34.9)",
+    "denominator": "Mild | 6 (30.0) | 20 | 4 (23.5) | 17 | 6.5 (-22.0 to 34.9)"
+  },
+  "note": "Denominator is the endpoint-specific number of day-7 ARDS cases, not total primary-analysis population.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC7306117",
+    "sha256": "186e1a31125cd67ba232559b4b233099a62fe30a7b4f2b8dde20c75bcb7216de",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
