@@ -1,0 +1,41 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41095572"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Control participants classified non-frail at 18 months",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 1,
+    "denominator": 55
+  },
+  "inputs_from": "Results, T3 non-frail control count and assessed group size",
+  "reported": "2.0",
+  "locator": "Results, frailty-status changes at T3",
+  "quotes": {
+    "reported": "The probability of being classified as non-frail versus pre-frail at T3 was 12.3% in the IG, compared to 2.0% in the CG.",
+    "numerator": "while just 1 maintained the non-frail status.",
+    "denominator": "at the end of the intervention period at 18 months of follow-up, 55 individuals in the CG and 57 in the IG were assessed."
+  },
+  "note": "One of the 55 controls assessed at 18 months was non-frail, or 1.8% of the full group. The paper reports 2.0% using the wording 'non-frail versus pre-frail'. Its denominator and rounding method for that figure are unspecified. This comparison uses all assessed controls.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12524544",
+    "sha256": "46014dd86df93a1914228d1a7f5d221125fce465dfc205bbfe13555fc8ef0c41",
+    "same_place": "apart",
+    "alternatives": [
+      {
+        "replace": "denominator",
+        "with": 50
+      }
+    ],
+    "on": "2027-01-01"
+  }
+}
