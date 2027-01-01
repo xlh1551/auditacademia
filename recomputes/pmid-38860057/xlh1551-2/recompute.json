@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38860057"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Red-zone excellent headphone rating",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 14,
+    "denominator": 18
+  },
+  "inputs_from": "Post-exam survey; red-zone participants",
+  "reported": "77.78",
+  "locator": "Results, red-zone survey ratings",
+  "quotes": {
+    "reported": "with (n=14) 77.78% of red zone subjects rating it \"excellent\", (n=3) 16.67% rating it \"good\" and (n=1) 5.56% rating it as \"fair\"",
+    "numerator": "with (n=14) 77.78% of red zone subjects rating it \"excellent\", (n=3) 16.67% rating it \"good\" and (n=1) 5.56% rating it as \"fair\"",
+    "denominator": "Our screening placed 18 subjects in the severe hearing loss zone (n=18) (62%)"
+  },
+  "note": "14/18 = 77.777…%, rounding to the printed 77.78%.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11163990",
+    "sha256": "651da265d3c9ea28d3e2830d26f035036ba41a61e085b878fff674e25c188187",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
