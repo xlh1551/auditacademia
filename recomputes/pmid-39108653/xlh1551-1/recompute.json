@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39108653"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Patients reporting tinnitus at treatment allocation",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 105,
+    "denominator": 113
+  },
+  "inputs_from": "Results, baseline tinnitus presence after allocation",
+  "reported": "93",
+  "locator": "Results, patient characteristics and baseline tinnitus",
+  "quotes": {
+    "reported": "After treatment allocation, 105 of 113 (93%) patients indicated experiencing tinnitus, ranging from slight/light to catastrophic, in all treatment groups (according to THI and TQ scores).",
+    "numerator": "After treatment allocation, 105 of 113 (93%) patients indicated experiencing tinnitus, ranging from slight/light to catastrophic, in all treatment groups (according to THI and TQ scores).",
+    "denominator": "After treatment allocation, 105 of 113 (93%) patients indicated experiencing tinnitus, ranging from slight/light to catastrophic, in all treatment groups (according to THI and TQ scores)."
+  },
+  "note": "105/113 ×100 = 92.920354%, which rounds to 93% at whole-percent precision. This is tinnitus presence at allocation across the four as-treated follow-up groups.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11300248",
+    "sha256": "bc18e7bdde9b0d9e806665896ff7b5c770ec882273c0e8e6f417eb1639ce3a89",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
