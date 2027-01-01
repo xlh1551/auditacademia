@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "37240814"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Epley group VSS-sf improvement, pre-treatment minus post-treatment",
+  "kind": "difference",
+  "inputs": {
+    "a": 38.93,
+    "b": 8.8
+  },
+  "inputs_from": "Table 4, Group A VSS-sf pre/post means",
+  "reported": "30.13",
+  "locator": "Table 4, within-group VSS-sf change",
+  "quotes": {
+    "reported": "VSS-sf score | Group A | 38.93 ± 0.93 | 8.80 ± 0.83 | 30.13 ± 1.43 | 21.06 | <0.001",
+    "a": "VSS-sf score | Group A | 38.93 ± 0.93 | 8.80 ± 0.83 | 30.13 ± 1.43 | 21.06 | <0.001",
+    "b": "VSS-sf score | Group A | 38.93 ± 0.93 | 8.80 ± 0.83 | 30.13 ± 1.43 | 21.06 | <0.001"
+  },
+  "note": "38.93−8.80=30.13 VSS-sf points, matching the printed mean change.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10222749",
+    "sha256": "cb992df4552e9fb94e4d17e18d28eff14f512638ebb009120054e54e72f831b2",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
