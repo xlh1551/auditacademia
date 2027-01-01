@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "31112383"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Started continuous cisatracurium infusion within 48 hours, intervention",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 488,
+    "denominator": 501
+  },
+  "inputs_from": "Abstract, Results",
+  "reported": "97.4",
+  "locator": "Abstract, Results",
+  "quotes": {
+    "numerator": "488 of the 501 patients (97.4%) in the intervention group started a continuous infusion of cisatracurium",
+    "reported": "488 of the 501 patients (97.4%) in the intervention group started a continuous infusion of cisatracurium",
+    "denominator": "488 of the 501 patients (97.4%) in the intervention group started a continuous infusion of cisatracurium"
+  },
+  "note": "488 / 501 × 100 = 97.40519%, rounding to 97.4%.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC6741345",
+    "sha256": "43784d42cfe7750a06dcaa757c04ffdb9e8e3e8805bdfb20d051eec92757fc15",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
