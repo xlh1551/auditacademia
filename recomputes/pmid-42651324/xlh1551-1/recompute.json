@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42651324"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Unadjusted US minus SWD displayed means: MNCSA 1 month",
+  "kind": "difference",
+  "inputs": {
+    "a": 12.63,
+    "b": 12.55
+  },
+  "inputs_from": "Table 3, US and SWD means at follow-up and reported mean difference; n=20 per group",
+  "reported": "0.08",
+  "locator": "Table 3, MNCSA 1 month",
+  "quotes": {
+    "a": "MNCSA (mm^2) | 1 Month | 12.63 ± 2.03 | 12.55 ± 2.29 | 0.08 | -1.31 to 1.46 | 0.913",
+    "b": "MNCSA (mm^2) | 1 Month | 12.63 ± 2.03 | 12.55 ± 2.29 | 0.08 | -1.31 to 1.46 | 0.913",
+    "reported": "MNCSA (mm^2) | 1 Month | 12.63 ± 2.03 | 12.55 ± 2.29 | 0.08 | -1.31 to 1.46 | 0.913"
+  },
+  "note": "Displayed US mean minus SWD mean is 12.63−12.55=0.08, matching the printed mean difference 0.08 at the displayed precision. This is a point-estimate subtraction, not a refit of the group comparison.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13512559",
+    "sha256": "8f2384166384114999dbd5b76fee7f1819b4b71612d89dec3e95dcd1a081a122",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
