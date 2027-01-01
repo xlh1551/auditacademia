@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41420241"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Follow-up participants with one or more falls, control arm",
+  "kind": "ratio",
+  "inputs": {
+    "numerator": 41,
+    "denominator": 90
+  },
+  "inputs_from": "Table 3, follow-up PEF count and fall-diary denominator",
+  "reported": "0.456",
+  "locator": "Table 4, follow-up proportion of participants who experienced a fall",
+  "quotes": {
+    "reported": "CTR | 0.778 | 0.479-1.076 | < 0.001 | 0.456 | 0.355-0.560",
+    "numerator": "CTR | 90 | 66 (73) | 24 (27) | 49 (54) | 41 (46)",
+    "denominator": "CTR | 90 | 66 (73) | 24 (27) | 49 (54) | 41 (46)"
+  },
+  "note": "41 / 90 = 0.455556..., which rounds to the Table 4 proportion 0.456. PEF means participants who experienced one or more falls; this is not the total-fall incidence rate.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12831356",
+    "sha256": "b246710dc0d8a765a51ae6d7d71f1f5510a32f0084391d2e8c7a5adf038c9dba",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
