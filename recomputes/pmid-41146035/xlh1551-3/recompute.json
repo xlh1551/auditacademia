@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41146035"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Five-day cumulative delirium cases sum to reported total",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      14,
+      5
+    ]
+  },
+  "inputs_from": "Results prose and Table 2, within-five-day POD outcome",
+  "reported": "19",
+  "locator": "Results, Primary outcomes; Table 2",
+  "quotes": {
+    "reported": "Overall, 19 patients developed POD, indicating an incidence rate of 20.7%.",
+    "parts": [
+      "Within 5 days after surgery | 14(30.4%) | 5(10.9%) | 0.28(0.09-0.86) | 5.37 | 0.020^a",
+      "Within 5 days after surgery | 14(30.4%) | 5(10.9%) | 0.28(0.09-0.86) | 5.37 | 0.020^a"
+    ]
+  },
+  "note": "The two arm-specific five-day case counts sum to 19, matching the reported overall total. The day-specific rows are repeated assessments and should not be summed as unique cases.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12557987",
+    "sha256": "7aa16ed423a8345cfacd824abf828dd5fa71d8af6e0bb332a4d1f1e4db272856",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
