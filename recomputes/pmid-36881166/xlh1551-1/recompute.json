@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "36881166"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Categorical hearing recovery, ancrod full analysis set",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 4,
+    "denominator": 22
+  },
+  "inputs_from": "Table 4, categorical change of SSHL, FAS group header and recovery row",
+  "reported": "18.2",
+  "locator": "Table 4, FAS categorical change, recovery, ancrod",
+  "quotes": {
+    "reported": "Recovery, n (%) | 4 (18.2) | 3 (33.3) | 4 (30.8) | 3 (42.9)",
+    "numerator": "Recovery, n (%) | 4 (18.2) | 3 (33.3) | 4 (30.8) | 3 (42.9)",
+    "denominator": "Treatment | Ancrod (n = 22) | Placebo (n = 9) | Ancrod (n = 13) | Placebo (n = 7)"
+  },
+  "note": "4/22 = 18.18…%, rounding to the printed 18.2%. Denominator is FAS ancrod n=22.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10382375",
+    "sha256": "d120e7e995ac19aa33320a4b1f4b9f901f8ebfc01f82ed25ddad0f9dfe068207",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
