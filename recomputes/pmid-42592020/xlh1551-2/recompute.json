@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42592020"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Neurodynamic group one-year retention count",
+  "kind": "difference",
+  "inputs": {
+    "a": 190,
+    "b": 7
+  },
+  "inputs_from": "Results, randomized arm size and group-specific loss to follow-up",
+  "reported": "183",
+  "locator": "Results, one-year participant flow",
+  "quotes": {
+    "a": "Neurodynamic group (n=190)",
+    "b": "with seven lost to follow-up",
+    "reported": "after the 1-year follow-up, there were 183 participants in the neurodynamic technique group and 181 in the desensitization maneuvers group. Sixteen participants were lost to follow-up at 1 year."
+  },
+  "note": "190 randomized minus 7 lost leaves 183, matching the reported neurodynamic one-year follow-up count.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13463407",
+    "sha256": "d303966783d7fc6fecc56c9c3c8f13578701dbe21b1b1bc7596db8fda9d035ee",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
