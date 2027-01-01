@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42870113"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "VAS pain, Group A HILT + PT displayed mean change",
+  "kind": "difference",
+  "inputs": {
+    "a": 1.9,
+    "b": 6.8
+  },
+  "inputs_from": "Table 2, baseline mean, post-intervention mean, and mean change",
+  "reported": "-4.9",
+  "locator": "Table 2, outcome row",
+  "quotes": {
+    "a": "Group A (HILT + PT) | 6.8 ± 1.0 | 1.9 ± 0.9 | -4.9",
+    "b": "Group A (HILT + PT) | 6.8 ± 1.0 | 1.9 ± 0.9 | -4.9",
+    "reported": "Group A (HILT + PT) | 6.8 ± 1.0 | 1.9 ± 0.9 | -4.9"
+  },
+  "note": "Displayed post mean minus baseline mean gives 1.9−6.8=-4.9, matching the printed mean change -4.9. This checks displayed group-mean arithmetic only; it does not refit ANCOVA or its between-group tests.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13661694",
+    "sha256": "795192a58ba3222afe333dc3613ff406611b4f213d106875ebe9b9c124ddd081",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
