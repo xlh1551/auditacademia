@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39972017"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Women with fall fractures in control polypharmacy subgroup",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 14,
+    "denominator": 151
+  },
+  "inputs_from": "Table 4, number of women with fractures and subgroup N",
+  "reported": "9.3",
+  "locator": "Table 4, 4 or more drugs, no intervention",
+  "quotes": {
+    "reported": "4 or more drugs\nNo intervention\n| 151 | 14 (9.3%) | 699",
+    "numerator": "4 or more drugs\nNo intervention\n| 151 | 14 (9.3%) | 699",
+    "denominator": "4 or more drugs\nNo intervention\n| 151 | 14 (9.3%) | 699"
+  },
+  "note": "14 / 151 = 9.2715...%, which rounds to the printed 9.3%. This is women with a fall-related fracture, not total fracture events.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11839976",
+    "sha256": "5fa0549d9bcddc9b9f47bd5deff362056becd6d82c4bf3de2a76c4e9c0cb78fe",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
