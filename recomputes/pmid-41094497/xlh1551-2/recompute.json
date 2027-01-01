@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41094497"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Quality-of-life displayed mean change: Control group, immediately postintervention",
+  "kind": "difference",
+  "inputs": {
+    "a": 43.93,
+    "b": 45.02
+  },
+  "inputs_from": "Table 4 total quality-of-life score, baseline, follow-up, and change rows",
+  "reported": "-1.08",
+  "locator": "Table 4, total quality-of-life score and corresponding change row",
+  "quotes": {
+    "a": "Immediately after the intervention | 66.56 ± 10.66 | 43.93 ± 18.35 | T = 6/3",
+    "b": "Before intervention 44.67 | 44.67 ± 19.85 | 45.02 ± 21.25 | T = 0.07",
+    "reported": "Changes immediately after the intervention compared to before | 21.89 ± 13.12 | -1.08 ± 19.87 | T = 5.7"
+  },
+  "note": "Table 4 displayed means yield 43.93−45.02=−1.09 versus reported change −1.08, a 0.01 displayed-precision difference. The Results prose gives the control baseline mean as 44.02, unlike Table 4’s 45.02; using the prose value would produce −0.09. The cross-section discrepancy is retained without inferring which baseline value is correct. Rounding the input means can account for the 0.01-point difference.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12522334",
+    "sha256": "f72b25afac4fc014ea2d7d4d3fce5106845de993ce43f6b563f057d0efd006e8",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
