@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40629319"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Baseline swelling mean difference printed in Table 2",
+  "kind": "difference",
+  "inputs": {
+    "a": 1.25,
+    "b": 1.23
+  },
+  "inputs_from": "Table 2 baseline swelling group means and reported mean difference",
+  "reported": "0.15",
+  "locator": "Table 2, baseline swelling",
+  "quotes": {
+    "a": "Swelling (cm) | 1.25 ± 0.20 | 1.23 ± 0.20 | 0.15(-0.08-0.11) | 0.308 | 0.759",
+    "b": "Swelling (cm) | 1.25 ± 0.20 | 1.23 ± 0.20 | 0.15(-0.08-0.11) | 0.308 | 0.759",
+    "reported": "Swelling (cm) | 1.25 ± 0.20 | 1.23 ± 0.20 | 0.15(-0.08-0.11) | 0.308 | 0.759"
+  },
+  "note": "The displayed group means differ by 1.25−1.23=0.02 cm in magnitude, whereas Table 2 prints MD 0.15. Table 3 independently lists baseline swelling means 1.25 and 1.23 with MD 0.02. The discrepancy is limited to the printed Table 2 entry; subtraction direction does not explain the magnitude difference.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12235833",
+    "sha256": "05473f44194459170500465c11c165f9ee240b91d72043634199ff590acec9cf",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
