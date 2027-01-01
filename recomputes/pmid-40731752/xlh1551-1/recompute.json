@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40731752"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Knee OA, CPT-G",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 15,
+    "denominator": 30
+  },
+  "inputs_from": "Table 1, Osteoarthritis diagnosis rows; group headers n=30 each",
+  "reported": "50.00",
+  "locator": "Table 1, Osteoarthritis diagnosis",
+  "quotes": {
+    "reported": "Knee | 15 (50.00%) | 19 (63.33%) | 0.298",
+    "numerator": "Knee | 15 (50.00%) | 19 (63.33%) | 0.298",
+    "denominator": "| CPT-G (n = 30) | NIVR-G (n = 30)"
+  },
+  "note": "15/30 × 100 = 50.0000%, rounding to the printed 50.00%. Baseline diagnostic category share. These baseline counts also appear in the primary trial publication (PMID 40363999).",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12298013",
+    "sha256": "cb801ba28c9db58eb12e4051f7d35fbaf8fc6d1d05c2b7a43111c93ec069ed7a",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
