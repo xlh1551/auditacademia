@@ -1,0 +1,41 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40624853"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Directional-control treatment contrast from displayed group mean changes, CVRT minus HEP",
+  "kind": "difference",
+  "inputs": {
+    "a": 23.1,
+    "b": -1
+  },
+  "inputs_from": "Table 2 directional-control mean changes for CVRT and HEP",
+  "reported": "24.0",
+  "locator": "Results, comparison between treatments; Table 2, Directional control",
+  "quotes": {
+    "reported": "CVRT was superior to HEP for directional control (24.0; 95% CI 4.4-43.6; P = .01)",
+    "a": "Directional control, % | 23.1 (12.2-34.0) | -1.0 (-14.4 to 12.4) | 19.5 (2.5-36.4)\n.009",
+    "b": "Directional control, % | 23.1 (12.2-34.0) | -1.0 (-14.4 to 12.4) | 19.5 (2.5-36.4)\n.009"
+  },
+  "note": "The displayed Table 2 group mean changes subtract to 23.1−(−1.0)=24.1 percentage points, while the Results prose reports 24 (one decimal in the abstract: 24.0). The 0.1 difference is compatible with independent rounding of displayed mean-change estimates; this is arithmetic on reported changes, not a refit of the group comparison.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12379862",
+    "sha256": "39c0202e925de81fd3fd041e737582261b653027476a8a92ff2e1598246e2cf4",
+    "same_place": "apart",
+    "alternatives": [
+      {
+        "replace": "a",
+        "with": 23
+      }
+    ],
+    "on": "2027-01-01"
+  }
+}
