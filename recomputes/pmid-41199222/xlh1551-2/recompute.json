@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41199222"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "ITT participants experiencing one or more recurrent falls, usual-care arm",
+  "kind": "ratio",
+  "inputs": {
+    "numerator": 27,
+    "denominator": 108
+  },
+  "inputs_from": "Table 3, ITT control arm fallers and randomized denominator",
+  "reported": "25",
+  "locator": "Table 3, six-month recurrent fall rates, ITT",
+  "quotes": {
+    "reported": "Intention to treat* | N = 216 | N = 108 | N = 108\n49 (22.7%) | 22 (20.4%) | 27 (25%) | -4.6% (-15.8 to 6.5) | 0.42",
+    "numerator": "Intention to treat* | N = 216 | N = 108 | N = 108\n49 (22.7%) | 22 (20.4%) | 27 (25%) | -4.6% (-15.8 to 6.5) | 0.42",
+    "denominator": "Intention to treat* | N = 216 | N = 108 | N = 108\n49 (22.7%) | 22 (20.4%) | 27 (25%) | -4.6% (-15.8 to 6.5) | 0.42"
+  },
+  "note": "27 / 108 = 25%, matching the printed whole-percent value. The endpoint is people with at least one fall, not total fall events.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12590704",
+    "sha256": "1580cd4b69d4d50b4d7c10efacdde5f83fda4be3585a25baf1a7852e77ff09ba",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
