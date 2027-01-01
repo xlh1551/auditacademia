@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "29897851"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Recovery, with return to baseline status, fast 0.45% sodium chloride",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 102,
+    "denominator": 114
+  },
+  "inputs_from": "Table 4, Adverse Events",
+  "reported": "89.5",
+  "locator": "Table 4, Adverse Events",
+  "quotes": {
+    "reported": "Recovery, with return to baseline status | 102 (89.5) | 109 (87.9) | 108 (91.5) | 118 (91.5)",
+    "numerator": "Recovery, with return to baseline status | 102 (89.5) | 109 (87.9) | 108 (91.5) | 118 (91.5)",
+    "denominator": "Any adverse event - no. of episodes | 114 | 124 | 118 | 129"
+  },
+  "note": "Table 4 reports safety events by episode; the published percentages use the arm-specific counts of episodes with any adverse event as denominator. Repeat episodes are not unique-child counts.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC6051773",
+    "sha256": "39c208ad4dd560954990e1c505a91ad47f6de5f7a2d3132a7107003a3d280589",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
