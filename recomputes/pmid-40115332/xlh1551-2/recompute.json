@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40115332"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Reported sample loss from recruited to completed participants",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 12,
+    "denominator": 83
+  },
+  "inputs_from": "Results, recruitment and withdrawal counts",
+  "reported": "14.5",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "resulting in a 14.5% sample loss",
+    "numerator": "12 participants left due to personal reasons",
+    "denominator": "At the beginning of the experiment, 83 participants were recruited"
+  },
+  "note": "12/83×100 = 14.4578%, rounding to the reported 14.5%. The flow also reconciles: 83 recruited minus 12 withdrawals equals 71 completers.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11922865",
+    "sha256": "f0ab87c4225a0be973ee61686914e49a78b9b326425eedf126bfe28bf48b3b07",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
