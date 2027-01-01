@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38968532"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "10MWT without head turns, control group",
+  "kind": "difference",
+  "inputs": {
+    "a": 1.18,
+    "b": 1.25
+  },
+  "inputs_from": "Table 3, displayed pre- and post-treatment group means and mean change",
+  "reported": "-0.07",
+  "locator": "Table 3, within-group outcome results",
+  "quotes": {
+    "reported": "10MWT | Control | 1.25 ± 0.21 | 0.07 [-0.14 to 0.25] | 0.56 | 1.18 ± 0.20 | -0.25[-0.48 to -0.05]\n0.01\n| 0.20 (0.48) | -0.07\n[-0.25 to 0.11] | 0.43 | 0.00 (0.49)",
+    "a": "10MWT | Control | 1.25 ± 0.21 | 0.07 [-0.14 to 0.25] | 0.56 | 1.18 ± 0.20 | -0.25[-0.48 to -0.05]\n0.01\n| 0.20 (0.48) | -0.07\n[-0.25 to 0.11] | 0.43 | 0.00 (0.49)",
+    "b": "10MWT | Control | 1.25 ± 0.21 | 0.07 [-0.14 to 0.25] | 0.56 | 1.18 ± 0.20 | -0.25[-0.48 to -0.05]\n0.01\n| 0.20 (0.48) | -0.07\n[-0.25 to 0.11] | 0.43 | 0.00 (0.49)"
+  },
+  "note": "Displayed post-treatment mean minus pre-treatment mean is 1.18−1.25=-0.07, matching the reported mean change -0.07 at its displayed precision. This is a within-group subtraction of displayed means; it is not a between-group treatment effect. The Discussion reverses the study and control labels for these gait-speed changes. The arm assignment here follows Table 3 and the Results.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11224863",
+    "sha256": "b57efee0ae2b22fca99e2792fe21aa2ce7a0a36ece72d72d47c0d464c114a41d",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
