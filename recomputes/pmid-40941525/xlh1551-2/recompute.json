@@ -23,7 +23,7 @@
     "a": "Unaffected Limb | CKC | 88.60 ± 7.52 | 102.2 ± 3.54 ***† | -12.58\n(-17.32, -7.85) | +12.36\n(3.65, 21.08) | 0.162 | 0.001 | 0.000 | 0.529",
     "b": "Unaffected Limb | CKC | 88.60 ± 7.52 | 102.2 ± 3.54 ***† | -12.58\n(-17.32, -7.85) | +12.36\n(3.65, 21.08) | 0.162 | 0.001 | 0.000 | 0.529\nOKC | 87.46 ± 11.75 | 85.15 ± 13.69 | +0.38\n(-4.28, 5.03)"
   },
-  "note": "The displayed post means subtract to 102.2 - 85.15 = 17.05, whereas the paper labels +12.36 as the between-group post-test contrast. The paper also prints the same +12.36 in prose. The methods describe post hoc between-group testing but do not make clear in these excerpts why the reported contrast differs from the displayed post means; cause is undetermined.",
+  "note": "Table 6 labels 102.2 and 85.15 as the unaffected-limb post-test means, giving 17.05. The prose assigns the open-chain value 87.29 to this limb instead, giving 14.91. Neither reproduces the reported contrast of +12.36. This checks subtraction of displayed means only. The source does not resolve the conflicting labels.",
   "read_by_checker": {
     "source": "ncbi",
     "part": "full_text",
