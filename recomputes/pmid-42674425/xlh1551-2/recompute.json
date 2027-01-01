@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42674425"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "GI visual-contrast displayed median difference from T0 to T2",
+  "kind": "difference",
+  "inputs": {
+    "a": 20.5,
+    "b": 18.5
+  },
+  "inputs_from": "Table 2, GI contrast-sensitivity medians at T2 and T0",
+  "reported": "2.0",
+  "locator": "Abstract and Table 2, contrast sensitivity, GI",
+  "quotes": {
+    "reported": "scores increasing by a median of 2.0 (18.5-20.5) units",
+    "a": "Contrast sensitivity\n18.50 (2.25)\n^a\n19.50 (1.75)\n^ab\n20.50 (4.25)",
+    "b": "Contrast sensitivity\n18.50 (2.25)\n^a\n19.50 (1.75)\n^ab\n20.50 (4.25)"
+  },
+  "note": "20.50−18.50=2.00 units, matching the abstract's stated increase from the displayed GI T0 and T2 medians. This is a subtraction of group medians and is not interpreted as the median of individual changes.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13529347",
+    "sha256": "0c6bc686bb19afe0a8f6390ab01d13447d23076c0590adfe8bcdc250abc36abd",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
