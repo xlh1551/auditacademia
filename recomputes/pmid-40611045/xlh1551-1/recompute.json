@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40611045"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Three randomized groups sum to 114 men",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      38,
+      38,
+      38
+    ]
+  },
+  "inputs_from": "Methods randomized arm Ns and Table 2 baseline headers",
+  "reported": "114",
+  "locator": "Methods, randomized participants; Table 2, baseline group headers",
+  "quotes": {
+    "parts": [
+      "usual care (n = 38)",
+      "sham-auriculotherapy (n = 38)",
+      "true-auriculotherapy (n = 38)"
+    ],
+    "reported": "Finally, 114 patients were randomized to the usual care group, sham-auriculotherapy group, or true-auriculotherapy group."
+  },
+  "note": "The three displayed randomized arm Ns sum to 38+38+38=114, matching the reported randomized total. Primary outcomes are GEE model estimates; the source text does not provide independent raw outcome counts for direct rate checks.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12231745",
+    "sha256": "cf90d7b9f62fa87c8594c609ffab0af6ea53a856dfb225a0378589c48e493fa3",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
