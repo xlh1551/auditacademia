@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "37130583"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Best-function response categories at five years versus the printed response count",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      18,
+      5,
+      10
+    ]
+  },
+  "inputs_from": "Table II, Which hip has the best overall function? Five years column",
+  "reported": "34",
+  "locator": "Table II, primary patient-reported outcome",
+  "quotes": {
+    "reported": "Which hip has the best overall function?\n| 41 | 37 | 0.287 | 34 | 0.240",
+    "parts": [
+      "Both | 15 | 28 | 18",
+      "Fitmore | 14 | 7 | 5",
+      "CLS | 12 | 12 | 10"
+    ]
+  },
+  "note": "The five-year categories sum to 33 (18+5+10), one fewer than the table's 34 responses. A missing/uncategorized answer may explain this, but the source does not state a reason. Counts refer to patient-level preferences between paired hips.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10154086",
+    "sha256": "7c90a4aa97883b910e1cda9db02b63a17fd09ee0200b1b1c70a7bbe33525586f",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
