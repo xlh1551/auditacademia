@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41561330"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Final analyzed groups sum to 23 completers",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      11,
+      6,
+      6
+    ]
+  },
+  "inputs_from": "Results, final analyzed groups",
+  "reported": "23",
+  "locator": "Results, participant allocation",
+  "quotes": {
+    "reported": "data from 23 patients (CVRT = 11, GVRT = 6, VORX = 6) were included in the final analysis",
+    "parts": [
+      "data from 23 patients (CVRT = 11, GVRT = 6, VORX = 6) were included in the final analysis",
+      "data from 23 patients (CVRT = 11, GVRT = 6, VORX = 6) were included in the final analysis",
+      "data from 23 patients (CVRT = 11, GVRT = 6, VORX = 6) were included in the final analysis"
+    ]
+  },
+  "note": "11+6+6=23 analyzed completers, matching the reported final analysis population.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12812630",
+    "sha256": "391d97e12d7da114bccfa4d704e5194370e31f767b0553561d9df209bf1f1778",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
