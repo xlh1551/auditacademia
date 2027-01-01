@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41299331"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Participants assessed at 16 weeks across both groups",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      25,
+      23
+    ]
+  },
+  "inputs_from": "Results, final sample by group after four dropouts",
+  "reported": "48",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "the final sample consisted of 48 participants",
+    "parts": [
+      "25 participants in the IG",
+      "23 participants in the CG"
+    ]
+  },
+  "note": "After two participants in each group missed reassessment, 25 intervention participants and 23 controls remained at 16 weeks, matching the reported 48.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12751386",
+    "sha256": "2a674154d36167ee104828952700989353f253e5ff1e3a49e5f24442f8d92f13",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
