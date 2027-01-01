@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "31609716"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Completing group sizes sum to eight participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      4,
+      4
+    ]
+  },
+  "inputs_from": "Methods, participants completing the study in experimental and control groups",
+  "reported": "8",
+  "locator": "Results and Figure 3 caption",
+  "quotes": {
+    "reported": "Results of clinical outcome measures for eight participants with UVD.",
+    "parts": [
+      "four participants in the EG (68.1±7.5 yrs, one male) and four participants in the CG",
+      "four participants in the EG (68.1±7.5 yrs, one male) and four participants in the CG"
+    ]
+  },
+  "note": "4 experimental + 4 control participants = 8 study completers, matching the Figure 3 caption.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC9249282",
+    "sha256": "f1b2e19131fdaa911b56f8a718ca25aefa9e0d5f0195be6f042337403d845ddd",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
