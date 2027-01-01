@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40256932"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Falls resulting in injury as a proportion of all self-reported falls",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 11,
+    "denominator": 21
+  },
+  "inputs_from": "Results prose, total reported falls and injury count",
+  "reported": "52.4",
+  "locator": "Results, self-reported falls",
+  "quotes": {
+    "reported": "Eleven falls (52.4%) resulted in injury.",
+    "numerator": "Eleven falls (52.4%) resulted in injury.",
+    "denominator": "Number of falls | 1 | 2 | 3 | 4 | 5 | 6 | 21 (100)"
+  },
+  "note": "11/21×100 = 52.3810%, rounding to 52.4%. The denominator 21 is the total self-reported falls shown in Table 3. The linked erratum PMID 42339775 is described as correcting volume metadata only.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12035105",
+    "sha256": "67a0bdd3436be6a4156da7dee1b5197a7db9426d24fb2e940c149d81f9b35589",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
