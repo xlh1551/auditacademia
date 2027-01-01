@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39011313"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Moderate concern about falling category among analyzed participants",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 79,
+    "denominator": 178
+  },
+  "inputs_from": "Results and Table 1, moderate concern group count and full analyzed cohort",
+  "reported": "44.4",
+  "locator": "Results, participant concern categories",
+  "quotes": {
+    "reported": "44.4% (n = 79) reported moderate CaF",
+    "numerator": "44.4% (n = 79) reported moderate CaF",
+    "denominator": "Among 178 participants with a baseline CaF FESI-S score"
+  },
+  "note": "79/178×100 = 44.3820%, rounding to the reported 44.4%. This is a descriptive category share.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11249068",
+    "sha256": "c59766b72ee30148bbffd32c32ad22b109395f7e91b6d54f9803b9fadd997bf6",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
