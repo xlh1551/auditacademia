@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "36366250"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Initial recruitment minus discontinuations equals treatment completers",
+  "kind": "difference",
+  "inputs": {
+    "a": 30,
+    "b": 3
+  },
+  "inputs_from": "Results, initial recruitment and discontinuations",
+  "reported": "27",
+  "locator": "Results, Clinical Assessment",
+  "quotes": {
+    "reported": "therefore, 27 patients completed treatments",
+    "a": "Of the 30 initially recruited participants",
+    "b": "3 of them discontinued during the treatment period"
+  },
+  "note": "30 initially recruited−3 discontinuations=27 treatment completers, matching the reported count.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC9657265",
+    "sha256": "224bb47d98fa12f910b5a4596e29e876e0d9a81e4c5ba62fc2873a014d64d68e",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
