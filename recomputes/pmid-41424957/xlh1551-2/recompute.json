@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41424957"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "HA 24-week WOMAC-pain improvement from baseline and follow-up means",
+  "kind": "difference",
+  "inputs": {
+    "a": 8.3,
+    "b": 5.4
+  },
+  "inputs_from": "Table 3, HA WOMAC-pain baseline and week-24 means",
+  "reported": "2.9",
+  "locator": "Table 2 and Table 3, primary outcome, 24-week WOMAC-pain improvement",
+  "quotes": {
+    "reported": "24 weeks | 4.3 ± 0.7 | 2.9 ± 1.0",
+    "a": "Pain | PRP | 8.3 ± 0.9 | 7.2 ± 0.7 | 6.3 ± 1.0 | 5.3 ± 0.9 * | 4.8 ± 0.8 ** | 4.6 ± 0.8 ** | 4.1 ± 0.7 ** | .720\nHA | 8.3 ± 0.9 | 6.8 ± 0.9 | 6.3 ± 0.8 | 6.4 ± 1.0 | 6.0 ± 1.0 | 5.6 ± 0.9 * | 5.4 ± 0.9",
+    "b": "Pain | PRP | 8.3 ± 0.9 | 7.2 ± 0.7 | 6.3 ± 1.0 | 5.3 ± 0.9 * | 4.8 ± 0.8 ** | 4.6 ± 0.8 ** | 4.1 ± 0.7 ** | .720\nHA | 8.3 ± 0.9 | 6.8 ± 0.9 | 6.3 ± 0.8 | 6.4 ± 1.0 | 6.0 ± 1.0 | 5.6 ± 0.9 * | 5.4 ± 0.9"
+  },
+  "note": "The displayed HA WOMAC-pain means give 8.3 - 5.4 = 2.9 points, matching the reported 24-week mean improvement. This is arithmetic on displayed group means, not a refit of the repeated-measures analysis.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12712949",
+    "sha256": "1aee099ee259c310a9e37f9435ce0eafa40653214bd55c71a3107f6c9ab396a2",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
