@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38576912"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Randomized study arms sum to the analyzed sample",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      30,
+      30
+    ]
+  },
+  "inputs_from": "Table 2 group n values; Results analyzed patient total",
+  "reported": "60",
+  "locator": "Results, primary outcomes",
+  "quotes": {
+    "reported": "Data from 60 patients (60 eyes) with a mean age of 64.15±9.17 (range, 45-90) years, of whom 53% (n=32) were female, were analyzed.",
+    "parts": [
+      "Artificial tear (n=30) | Cyclosporine 0.05% (n=30)",
+      "Artificial tear (n=30) | Cyclosporine 0.05% (n=30)"
+    ]
+  },
+  "note": "30 patients per arm sum to 60 analyzed patients/eyes. The primary clinical endpoints are continuous tear-test measures and no raw event-rate percentages are reported.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10990346",
+    "sha256": "2a40e5861182645a3b1788b4407ed4e5cab55dc10e45c9a95de7d7ce6e72c6c6",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
