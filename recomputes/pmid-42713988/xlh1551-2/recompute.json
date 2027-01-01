@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42713988"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Six-month control group changed more than 20 DHI-N points",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 11,
+    "denominator": 42
+  },
+  "inputs_from": "Results, exploratory DHI-N change exceeding 20 points at 6 months",
+  "reported": "26",
+  "locator": "Results, exploratory DHI-N analysis",
+  "quotes": {
+    "reported": "26% (11/42) in the control group at 6 months",
+    "numerator": "26% (11/42) in the control group at 6 months",
+    "denominator": "26% (11/42) in the control group at 6 months"
+  },
+  "note": "11/42×100=26.1904%, which rounds to the printed 26% at whole-percent precision.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13685796",
+    "sha256": "4462d778972a46d2967cd7de159d5c2475c048258c187ccae1272707bd9d0f30",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
