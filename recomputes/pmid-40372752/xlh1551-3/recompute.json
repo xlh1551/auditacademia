@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40372752"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Participants with follow-up data",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 122,
+    "denominator": 129
+  },
+  "inputs_from": "Results, modified intention-to-treat follow-up population",
+  "reported": "94.6",
+  "locator": "Results, follow-up population",
+  "quotes": {
+    "reported": "Among the 129 women randomized, 122 (94.6%) provided follow-up data for at least 1 time point and were included in the analysis.",
+    "numerator": "Among the 129 women randomized, 122 (94.6%) provided follow-up data for at least 1 time point and were included in the analysis.",
+    "denominator": "Among the 129 women randomized, 122 (94.6%) provided follow-up data for at least 1 time point and were included in the analysis."
+  },
+  "note": "122/129 = 94.5736%, rounding to 94.6%. This is follow-up at one or more time points, not a count completing every visit.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12082367",
+    "sha256": "535ccf5b1631265b99ba1389823812ead7472972698b3760b154528b1a3a92d4",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
