@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42329399"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "PGI-I much better or very much better, ITNS-ON at 3 months",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 40,
+    "denominator": 137
+  },
+  "inputs_from": "Table 2, PGI-I “Much better or very much better” row",
+  "reported": "29.2",
+  "locator": "Table 2, PGI-I “Much better or very much better” row",
+  "quotes": {
+    "numerator": "Much better or very much better\nn/N (%) | 40/137 (29.2) | 9/67 (13.4) | 66/133 (49.6) | 69/129 (53.5)",
+    "denominator": "Much better or very much better\nn/N (%) | 40/137 (29.2) | 9/67 (13.4) | 66/133 (49.6) | 69/129 (53.5)",
+    "reported": "Much better or very much better\nn/N (%) | 40/137 (29.2) | 9/67 (13.4) | 66/133 (49.6) | 69/129 (53.5)"
+  },
+  "note": "40/137 = 29.19708%, which rounds directly to 29.2% at the published precision.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13731448",
+    "sha256": "723611b1af7cdc7954d7669b7d553f061f4297eacacb8dbebae2948187b27e98",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
