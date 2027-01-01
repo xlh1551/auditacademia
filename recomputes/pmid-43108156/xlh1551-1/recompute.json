@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "43108156"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "12-month follow-up completion, primary care physician-support arm",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 90,
+    "denominator": 107
+  },
+  "inputs_from": "Results, 12-month participant follow-up",
+  "reported": "84.1",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "At 12 months, follow-up was completed by 90/107 (84.1%), 84/107 (78.5%) and 62/108 (57.4%), respectively.",
+    "numerator": "At 12 months, follow-up was completed by 90/107 (84.1%), 84/107 (78.5%) and 62/108 (57.4%), respectively.",
+    "denominator": "At 12 months, follow-up was completed by 90/107 (84.1%), 84/107 (78.5%) and 62/108 (57.4%), respectively."
+  },
+  "note": "90/107 ×100 = 84.112150%, which rounds to 84.1% at one decimal. This is arm-specific participant follow-up, not a clinical efficacy estimate.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13816965",
+    "sha256": "a6454571b15ebaefdfe5e4053e3bcf6768abc439bd366862d4cf2af7c24a2250",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
