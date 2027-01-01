@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "36096771"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Per-protocol group sizes sum to the reported final sample",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      29,
+      32,
+      31
+    ]
+  },
+  "inputs_from": "Table 1, final per-protocol group sizes",
+  "reported": "92",
+  "locator": "Results and Table 1",
+  "quotes": {
+    "reported": "eventually, 92 patients were finalized the study per protocol",
+    "parts": [
+      "Number | 29 | 32 | 31",
+      "Number | 29 | 32 | 31",
+      "Number | 29 | 32 | 31"
+    ]
+  },
+  "note": "The Table 1 per-protocol group sizes sum to the stated final 92 participants (29+32+31). The source separately reports 6, 3, and 4 withdrawals from the 35-person groups, which total 13; 105−13=92.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC9464606",
+    "sha256": "11712680c9d211dcd5919ed5992dacfc9d0b45282b0272f0b8011bdb7d309097",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
