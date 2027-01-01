@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40740182"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Randomized group sizes sum to 70 patients",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      35,
+      35
+    ]
+  },
+  "inputs_from": "Abstract and Table 4 randomized group Ns",
+  "reported": "70",
+  "locator": "Abstract, participants; Table 4, group Ns",
+  "quotes": {
+    "reported": "a total of 70 patients",
+    "parts": [
+      "Group 1\nVR (n=35)",
+      "Group 2\nVR + Neck exercise (n=35)"
+    ]
+  },
+  "note": "35+35=70, matching the reported total enrolled. The clinical outcome comparisons are reported as group means and p-values; no raw outcome contrast is printed for an independent arithmetic check.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12305684",
+    "sha256": "94631e2702d29f5a97366ee7bef681dc425e37a443b2662e0a80c75a7913f72b",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
