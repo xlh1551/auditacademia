@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "38809014"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Follow-up group counts sum to enrolled participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      44,
+      50
+    ]
+  },
+  "inputs_from": "Table 1 group Ns and Results total enrollment",
+  "reported": "94",
+  "locator": "Results, baseline sample",
+  "quotes": {
+    "reported": "A total of 94 participants (188 eyes) were enrolled at baseline.",
+    "parts": [
+      "Clinical characteristics | Telemonitoring group (n = 44) | Usual care group (n = 50)",
+      "Clinical characteristics | Telemonitoring group (n = 44) | Usual care group (n = 50)"
+    ]
+  },
+  "note": "The randomized groups total 44+50=94 participants, matching enrollment. The paper separately identifies these as 188 eyes; patient-level randomized groups are used here.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11338021",
+    "sha256": "b719bf4b661da9be634912eb4ce0e8ccfd18a127a13c7533ac693611dcde877a",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
