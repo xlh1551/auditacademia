@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "43210793"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "VAS pain post-treatment PE minus PENS displayed means",
+  "kind": "difference",
+  "inputs": {
+    "a": 3.44,
+    "b": 4.24
+  },
+  "inputs_from": "Table 2 post-treatment VAS means; Results cross-sectional point contrast",
+  "reported": "-0.80",
+  "locator": "Table 2, Pain (VAS), post-treatment",
+  "quotes": {
+    "a": "PE group (34) | 7.47(1.48) | 3.44(1.24) | 2.97(1.17)",
+    "b": "PENS group (33) | 7.36(1.19) | 4.24(1.23) | 3.64(1.37)",
+    "reported": "a difference favoring the PE group was present at post-treatment (-0.80 points, 95% CI -1.40 to -0.20)"
+  },
+  "note": "Displayed PE mean minus PENS mean is 3.44−4.24=−0.80 points, matching the reported cross-sectional difference. This is a descriptive subtraction, not a model refit.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13885518",
+    "sha256": "97dd68908af876b65f723cecdcbd8aa6a42909bdbc25c533aac0ee265f8a3d75",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
