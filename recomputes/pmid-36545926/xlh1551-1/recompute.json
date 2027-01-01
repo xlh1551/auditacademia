@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "36545926"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Cemented and cementless cup follow-up groups sum to the 45-patient Table 1 cohort",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      23,
+      22
+    ]
+  },
+  "inputs_from": "Table 1, cemented and cementless cup patient Ns",
+  "reported": "45",
+  "locator": "Table 1, baseline demographics for 6-year follow-up",
+  "quotes": {
+    "reported": "Baseline demographics for 45 patients with 6 years' followup",
+    "parts": [
+      "Cemented DMC (n = 23)",
+      "Cementless DMC (n = 22)"
+    ]
+  },
+  "note": "The Table 1 follow-up groups sum to 45 patients: 23 + 22. These are patients/cups, not paired hips.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC9772923",
+    "sha256": "1001adc44fa18f905b673cb4a210f91febf3aa0551b6d7d46244fc1400e001a8",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
