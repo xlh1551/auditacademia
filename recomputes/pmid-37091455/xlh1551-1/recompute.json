@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "37091455"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Patients with cognitive impairment, Control group",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 20,
+    "denominator": 30
+  },
+  "inputs_from": "Table 2, group n=30",
+  "reported": "66.67",
+  "locator": "Table 2, number with cognitive impairment",
+  "quotes": {
+    "reported": "No of patients with cognitive impairment | 20 (66.67%) | 7 (23.33%) | 5 (16.67%) | <0.0001* | 0.002* | 0.0002* | 0.747",
+    "numerator": "No of patients with cognitive impairment | 20 (66.67%) | 7 (23.33%) | 5 (16.67%) | <0.0001* | 0.002* | 0.0002* | 0.747",
+    "denominator": "Control group (n=30) | Ketamine group (n=30) | Dexmedetomidine group (n=30)\nP\n| P 1 | P 2 | P 3"
+  },
+  "note": "20/30 × 100 = 66.666667%, matching the reported 66.67%. The table labels this row “No of patients with cognitive impairment” but does not state an assessment time in the row; no timepoint is inferred.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10121090",
+    "sha256": "c9f013b15663fa381f2255e3a26af51103766300b013b54c8b507b8df802d0ea",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
