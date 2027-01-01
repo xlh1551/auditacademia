@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39962464"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Analyzed eye groups sum to total analyzed eyes",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      47,
+      45
+    ]
+  },
+  "inputs_from": "Abstract, analyzed eye counts by group and total",
+  "reported": "92",
+  "locator": "Abstract, Results",
+  "quotes": {
+    "reported": "A total of 92 eyes were included in the analysis, with 47 eyes in the FLACS group and 45 eyes in the CPS group.",
+    "parts": [
+      "A total of 92 eyes were included in the analysis, with 47 eyes in the FLACS group and 45 eyes in the CPS group.",
+      "A total of 92 eyes were included in the analysis, with 47 eyes in the FLACS group and 45 eyes in the CPS group."
+    ]
+  },
+  "note": "47 FLACS eyes plus 45 CPS eyes equals 92 analyzed eyes. The denominator is eyes, not patients.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11834226",
+    "sha256": "372e5ae23d5d85e7df787aeb5b693194b48b2b1b4853b21279f4deb3ca06ce77",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
