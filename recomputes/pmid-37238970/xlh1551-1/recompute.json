@@ -1,0 +1,40 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "37238970"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Randomized arm sizes sum to 48 participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      23,
+      25
+    ]
+  },
+  "inputs_from": "Results, randomized CPE and VR groups",
+  "reported": "48",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "A total of 48 patients were included in the study and randomly assigned to treatment groups",
+    "parts": [
+      "CPE: n = 23; VR: n = 25",
+      "CPE: n = 23; VR: n = 25"
+    ]
+  },
+  "note": "23 CPE + 25 VR participants = 48 randomized, matching the stated total.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10216255",
+    "sha256": "423abf9d0973ca050411a88ea23b7cb9992a5cf2cfa4993dea95959bc78755b8",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
