@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42999603"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Participants who did not complete schedule sum across groups",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      12,
+      10,
+      7
+    ]
+  },
+  "inputs_from": "Results participant flow, noncompletion by arm",
+  "reported": "29",
+  "locator": "Results, participant flow",
+  "quotes": {
+    "reported": "In total, 29 participants did not complete the full treatment and follow-up schedule, 12 in the EA combined with surround needling group, 10 in the sham EA group and 7 in the control group.",
+    "parts": [
+      "In total, 29 participants did not complete the full treatment and follow-up schedule, 12 in the EA combined with surround needling group, 10 in the sham EA group and 7 in the control group.",
+      "In total, 29 participants did not complete the full treatment and follow-up schedule, 12 in the EA combined with surround needling group, 10 in the sham EA group and 7 in the control group.",
+      "In total, 29 participants did not complete the full treatment and follow-up schedule, 12 in the EA combined with surround needling group, 10 in the sham EA group and 7 in the control group."
+    ]
+  },
+  "note": "12+10+7=29 participants who did not complete the full treatment and follow-up schedule.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13744176",
+    "sha256": "77417126a74f75742fca271e6db9e121abdfd2e88b89a2e489c4402bfe0a5da3",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
