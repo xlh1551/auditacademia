@@ -1,0 +1,42 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41899257"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Three randomized groups sum to 44 participants",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      16,
+      13,
+      15
+    ]
+  },
+  "inputs_from": "Table 3 baseline participant group Ns",
+  "reported": "44",
+  "locator": "Table 3, participant group headers; Abstract, randomized total",
+  "quotes": {
+    "parts": [
+      "Stabilization Exercises Combined with PFMT Group\nn = 16",
+      "Standard PFMT Group\nn = 13",
+      "Control Group\nn = 15"
+    ],
+    "reported": "A total of 44 women aged 18-65 years were randomized into three groups"
+  },
+  "note": "The displayed analysis-group Ns sum to 16+13+15=44, matching the reported randomized total. The primary outcome is reported as group means and test statistics; no raw outcome rates are printed for direct recomputation.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13027224",
+    "sha256": "d78a888c9f7fd156a14f56859a18bdb04a07e821f248089be1c60c4b96e3586f",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
