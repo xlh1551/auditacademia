@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "37265979"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Female participants in the control group at baseline",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 31,
+    "denominator": 45
+  },
+  "inputs_from": "Table 1, Sex (Female) row and control group header",
+  "reported": "68.9",
+  "locator": "Table 1, Participant Characteristics",
+  "quotes": {
+    "reported": "Sex (Female) | 31 (68.9%) | 33 (75.0%)",
+    "numerator": "Sex (Female) | 31 (68.9%) | 33 (75.0%)",
+    "denominator": "Control (n = 45)"
+  },
+  "note": "31/45×100 = 68.8889%, rounding to the reported 68.9%.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC10198682",
+    "sha256": "8041288a4dda233ef22b01f46b177885fc3c34d74dbd24324d5aeeebe8c7fb03",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
