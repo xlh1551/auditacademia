@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "36703800"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Eligibility assessment minus refusal equals randomized participants",
+  "kind": "difference",
+  "inputs": {
+    "a": 43,
+    "b": 1
+  },
+  "inputs_from": "Results, participant eligibility and refusal",
+  "reported": "42",
+  "locator": "Results, participant characteristics",
+  "quotes": {
+    "reported": "A total of 42 participants were randomly assigned",
+    "a": "From a total of 43 potential participants assessed for eligibility, 1 participant refused",
+    "b": "1 participant refused to participate in this study"
+  },
+  "note": "43 assessed−1 refusal=42 randomized participants, matching the reported total.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC9836908",
+    "sha256": "cb8a1a32a7c415b2413415cd8068bb37905d865b916412a6a0f2c49cda79bb3b",
+    "same_place": "paragraph",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
