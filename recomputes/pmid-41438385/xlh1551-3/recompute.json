@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41438385"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Week 4 response rate difference from printed arm rates",
+  "kind": "difference",
+  "inputs": {
+    "a": 92.55,
+    "b": 61.54
+  },
+  "inputs_from": "Table 2, response rates, week 4, without imputation",
+  "reported": "31.01",
+  "locator": "Table 2, Response rates, Week 4",
+  "quotes": {
+    "reported": "Week 4 | 87 (92.55) | 56 (61.54) | 31.01 (19.70, 42.33) | <0.001",
+    "a": "Week 4 | 87 (92.55) | 56 (61.54) | 31.01 (19.70, 42.33) | <0.001",
+    "b": "Week 4 | 87 (92.55) | 56 (61.54) | 31.01 (19.70, 42.33) | <0.001"
+  },
+  "note": "92.55 - 61.54 = 31.01 percentage points, matching the displayed difference. Table 2 presents the analysis without imputation and does not specify the number assessed in this row.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12719408",
+    "sha256": "9d92dab0249634d2f15ad3b2b021eb3616062a35beab2cb717f258dc8d149d06",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
