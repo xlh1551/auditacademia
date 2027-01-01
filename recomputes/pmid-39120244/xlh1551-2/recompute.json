@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "39120244"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Women in the intervention group at baseline",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 24,
+    "denominator": 28
+  },
+  "inputs_from": "Table 1, Women row and intervention group header",
+  "reported": "85.71",
+  "locator": "Table 1, baseline characteristics",
+  "quotes": {
+    "reported": "Women | 24 (85.71) | 24 (88.88) | 0.756",
+    "numerator": "Women | 24 (85.71) | 24 (88.88) | 0.756",
+    "denominator": "Variables, M ± SD or n (%) | Intervention Group (n = 28) | Control Group (n = 27) | p Value"
+  },
+  "note": "24/28×100 = 85.7143%, rounding to the reported 85.71%. This is a baseline sample description.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC11311896",
+    "sha256": "d38ae568a38b533cf3d53e9e6f8c505c1932a6a76d36d92fce59e48352aef6c9",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
