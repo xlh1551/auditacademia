@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42399912"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Postoperative infection, epinephrine group",
+  "kind": "percentage",
+  "inputs": {
+    "numerator": 1,
+    "denominator": 27
+  },
+  "inputs_from": "Table 2, postoperative complication or secondary outcome row; group Ns in Table 2 header",
+  "reported": "3.7",
+  "locator": "Table 2, postoperative complication or secondary outcome row",
+  "quotes": {
+    "numerator": "Postoperative Complication Infection No. (%)‡ | 1 (3.7) | 0 (0) | N.A",
+    "denominator": "Group 1: WALANT - Epinephrine\n(n = 27) | Group 2: WALANT - Tranexamic Acid (n = 26)",
+    "reported": "Postoperative Complication Infection No. (%)‡ | 1 (3.7) | 0 (0) | N.A"
+  },
+  "note": "1/27 = 3.70370%, which rounds directly to 3.7% at one decimal.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13602671",
+    "sha256": "70c0323ac2784cf7320d3844cfc33490028e87ee768de9e44eb6aadb85903e1e",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
