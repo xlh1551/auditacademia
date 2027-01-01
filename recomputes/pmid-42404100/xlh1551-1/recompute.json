@@ -1,0 +1,48 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42404100"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Randomized treatment arms sum to 41",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      21,
+      20
+    ]
+  },
+  "inputs_from": "Abstract, randomized and treated group sizes",
+  "reported": "41",
+  "locator": "Abstract, randomized participants and arm sizes",
+  "quotes": {
+    "parts": [
+      "CTR-US Group (N = 21)",
+      "mOCTR Group (N = 20)"
+    ],
+    "reported": "Forty-one randomized participants"
+  },
+  "note": "21 CTR-US plus 20 mOCTR participants equals the reported total of 41.",
+  "materials": [
+    {
+      "kind": "paper_xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331985/fullTextXML",
+      "status": "obtained",
+      "sha256": "f46fd0c8a0620a67e34c7b9dfe4b3914b63827ff1a4690b81d36ad9bc321c741"
+    }
+  ],
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13331985",
+    "sha256": "66dd7d19b24e18f505d06b27d99a00b98a3399a6fa565f80c9b41921a4919692",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
