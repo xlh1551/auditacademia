@@ -1,0 +1,44 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "40696652"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Enrollment flow categories sum to initial count",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      62,
+      48,
+      10,
+      28
+    ]
+  },
+  "inputs_from": "Results, trial flow",
+  "reported": "148",
+  "locator": "Results, Trial flowchart",
+  "quotes": {
+    "reported": "A total of 148 patients with KOA were initially enrolled in the study; however, only 62 patients ultimately participated due to attrition resulting from meeting inclusion criteria (n = 48), refusal to participate (n = 10), and loss to follow-up (n = 28).",
+    "parts": [
+      "only 62 patients ultimately participated due to attrition resulting from meeting inclusion criteria (n = 48), refusal to participate (n = 10), and loss to follow-up (n = 28).",
+      "only 62 patients ultimately participated due to attrition resulting from meeting inclusion criteria (n = 48), refusal to participate (n = 10), and loss to follow-up (n = 28).",
+      "only 62 patients ultimately participated due to attrition resulting from meeting inclusion criteria (n = 48), refusal to participate (n = 10), and loss to follow-up (n = 28).",
+      "only 62 patients ultimately participated due to attrition resulting from meeting inclusion criteria (n = 48), refusal to participate (n = 10), and loss to follow-up (n = 28)."
+    ]
+  },
+  "note": "62 + 48 + 10 + 28 = 148, matching the reported initial count. The prose phrase around the 48-person category is unclear; this record uses its numerical partition only and does not reinterpret that category.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12282777",
+    "sha256": "6b7a8003c2b6cfc90422f615d1f1387823e6eb6830cbee908b2573a5591961d3",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
