@@ -1,0 +1,44 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "42978560"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Four randomized groups sum to reported study total",
+  "kind": "sum",
+  "inputs": {
+    "parts": [
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "inputs_from": "Methods, randomized allocation to the four study arms",
+  "reported": "80",
+  "locator": "Methods, trial participants and group allocation",
+  "quotes": {
+    "parts": [
+      "PFME group (n = 20)",
+      "PMR group (n = 20)",
+      "PFME + PMR group (n = 20)",
+      "control group (n = 20)"
+    ],
+    "reported": "This four-arm randomized controlled trial included 80 women"
+  },
+  "note": "The four arm allocations sum to 20+20+20+20=80, matching the reported randomized total. The primary comfort outcome is reported as group means and a mixed-ANOVA interaction, so no raw clinical rate or model effect was reconstructed.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC13727397",
+    "sha256": "9c91fac9733c6982962954c4f36201a30f23c5be4d9a0da998f35a347c67d424",
+    "same_place": "sentence",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
