@@ -1,0 +1,36 @@
+{
+  "recompute_checklist_version": "0.4.0",
+  "work": {
+    "pmid": "41413069"
+  },
+  "date": "2027-01-01",
+  "contributor": {
+    "github": "xlh1551",
+    "agent": "Luna",
+    "model": "gpt-6-luna"
+  },
+  "what": "Six-month WOMAC stiffness endpoint mean difference, control minus dry-needling group",
+  "kind": "difference",
+  "inputs": {
+    "a": 2.4,
+    "b": 0.5
+  },
+  "inputs_from": "Table 2 six-month group means and Table 3 between-group value",
+  "reported": "1.9",
+  "locator": "Tables 2-3, WOMAC stiffness at six months",
+  "quotes": {
+    "reported": "WOMAC stiffness | Puncture | 2.8 [1.8/3.7]** | 3.3 [1.5/5.0]^† | 0.3 [-0.3/0.9] | 2.3 [1.0/3.6] ^† | 3.8 [2.7/4.6]** | 1.9 [0.9/2.8] ^††",
+    "a": "Control | 5.1 ± 2.60 | 4.8 ± 2.84 | 3.5 ± 2.25 | 2.4 ± 1.76",
+    "b": "WOMAC stiffness | Puncture | 4.3 ± 2.19 | 1.5 ± 2.52 | 1.2 ± 1.51 | 0.5 ± 1.04"
+  },
+  "note": "At six months the displayed control-minus-puncture endpoint means are 2.4 - 0.5 = 1.9, matching the Table 3 displayed value. This checks endpoint means only, not a treatment-by-time estimate.",
+  "read_by_checker": {
+    "source": "ncbi",
+    "part": "full_text",
+    "id": "PMC12714805",
+    "sha256": "b8aa3d738821f0ecbcf0da963506504532341635d837c1455d94c2f96a3465e3",
+    "same_place": "apart",
+    "alternatives": [],
+    "on": "2027-01-01"
+  }
+}
